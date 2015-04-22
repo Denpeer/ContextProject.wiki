@@ -1,1 +1,2 @@
-### ## Welcome to the ContextProject wiki!
+[Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit?usp=sharing)
+[ToDo List](https://docs.google.com/document/d/1a2swchSXYWUrSpyOIN9vRSwxKonfPXU6QYvdQlIdgBQ/edit?usp=sharing)
