@@ -8,6 +8,6 @@
 [User Stories](https://docs.google.com/document/d/17XfpulZrMyNjuO4RlfHfs1Iv4gOBFIUQdeF0XdfDXuw/edit?usp=sharing)
 
 # Sprint plans
-..
+[Plan 1](https://docs.google.com/document/d/12Y4lB1AC_Se7uZUazO-IsvptyjopzE0rJMMrH_Z0ymg/edit?usp=sharing)
 # Sprint reflections
 ..
