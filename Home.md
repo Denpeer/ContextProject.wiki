@@ -10,4 +10,4 @@
 # Sprint plans
 [Template](https://docs.google.com/document/d/12Y4lB1AC_Se7uZUazO-IsvptyjopzE0rJMMrH_Z0ymg/edit?usp=sharing)
 # Sprint reflections
-..
+[Template](https://docs.google.com/document/d/1m331O24X8a244nZ-bZIm55mwGAo2s8EA59PelzoA4Tg/edit?usp=sharing)
