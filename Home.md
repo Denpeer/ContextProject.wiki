@@ -1,3 +1,6 @@
+# Team Role Division
+[Team Organisation](https://docs.google.com/document/d/1Nt_fDVz46qDI8OxYLMFYetyYe2q5mMUGVO9gYiuMuiM/edit)
+
 # Ideas  
 [Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit)
 
