@@ -4,9 +4,9 @@
 # Ideas  
 [Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit)
 
-Top 3 game concepts:
-*[Wave Game](https://drive.google.com/open?id=1LTdWfL17AkX45KKw4hdkzAhpQ-jskM-_8oxszEClwOU&authuser=0)
-*[Act fast - Side Scroller Game](https://drive.google.com/open?id=1CgMQkEIsznaFCuRZtY_pz2bY7xNEFIF1n-9SJa7u2Lk&authuser=0)
+Top 3 game concepts:  
+* [Wave Game](https://drive.google.com/open?id=1LTdWfL17AkX45KKw4hdkzAhpQ-jskM-_8oxszEClwOU&authuser=0)  
+* [Act fast - Side Scroller Game](https://drive.google.com/open?id=1CgMQkEIsznaFCuRZtY_pz2bY7xNEFIF1n-9SJa7u2Lk&authuser=0)
 
 # Backlog
 [Product Backlog](https://docs.google.com/document/d/17XfpulZrMyNjuO4RlfHfs1Iv4gOBFIUQdeF0XdfDXuw/edit?usp=sharing)
