@@ -25,3 +25,6 @@ Top 3 game concepts:
 
 # Product Vision
 [Product Vision](https://docs.google.com/document/d/1s4fNjvkDWs2IA3cPfyd8rPcOubuiX0KGI8fm_uCNets/edit)
+
+# Architecture Design
+[Emergent Architecture Design](https://docs.google.com/document/d/1xHw25OpI_7zmNqh2Toa0XhvmLMQ_66HssOql_ZLmtjw/edit?usp=sharing)
