@@ -1,26 +1,27 @@
 # Team Role Division
-[Image pending] Dennis van Peer <br>
+![Dennis](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/dennis.jpg)
+Dennis van Peer <br>
 Product owner<br>
 Lead Designer<br>
 External communication<br>
 
-[Image pending] Olivier Dikken<br>
+![Olivier](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/olivier.jpg) Olivier Dikken<br>
 Scrum master<br>
 Interaction design<br>
 SFX/Audio design<br>
 
-[Image pending] Stephan Dumasy<br>
+![Stephan](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/stephan.jpg) Stephan Dumasy<br>
 Lead tester<br>
 
-[Image pending] Danilo Dumeljic<br>
+![Danilo](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/danilo.jpg) Danilo Dumeljic<br>
 Lead artist<br>
 
-[Image pending] Jonathan Raes<br>
+![Jonathan](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/jonathan.jpg) Jonathan Raes<br>
 Lead programmer<br>
 
 
-More Team organisation information:<br>
-* [Team Organisation](https://docs.google.com/document/d/1Nt_fDVz46qDI8OxYLMFYetyYe2q5mMUGVO9gYiuMuiM/edit)
+More Team organisation info<br>
+[Team Organisation](https://docs.google.com/document/d/1Nt_fDVz46qDI8OxYLMFYetyYe2q5mMUGVO9gYiuMuiM/edit)
 
 # Ideas  
 [Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit)
