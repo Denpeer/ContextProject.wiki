@@ -19,7 +19,7 @@ Lead artist<br>
 Lead programmer<br>
 
 
-More Team organisation info:<br>
+More Team organisation information:<br>
 * [Team Organisation](https://docs.google.com/document/d/1Nt_fDVz46qDI8OxYLMFYetyYe2q5mMUGVO9gYiuMuiM/edit)
 
 # Ideas  
