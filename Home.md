@@ -1,4 +1,25 @@
 # Team Role Division
+[Image pending] Dennis van Peer <br>
+Product owner<br>
+Lead Designer<br>
+External communication<br>
+
+[Image pending] Olivier Dikken<br>
+Scrum master<br>
+Interaction design<br>
+SFX/Audio design<br>
+
+[Image pending] Stephan Dumasy<br>
+Lead tester<br>
+
+[Image pending] Danilo Dumeljic<br>
+Lead artist<br>
+
+[Image pending] Jonathan Raes<br>
+Lead programmer<br>
+
+
+More Team organisation info<br>
 [Team Organisation](https://docs.google.com/document/d/1Nt_fDVz46qDI8OxYLMFYetyYe2q5mMUGVO9gYiuMuiM/edit)
 
 # Ideas  
