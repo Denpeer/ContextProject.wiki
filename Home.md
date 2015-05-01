@@ -40,8 +40,8 @@ Top 3 game concepts:
 # Sprint plans
 >[Template](https://docs.google.com/document/d/12Y4lB1AC_Se7uZUazO-IsvptyjopzE0rJMMrH_Z0ymg/edit?usp=sharing)  
 
-* [Sprint plan 1](https://docs.google.com/document/d/1vRQhqiBunwlccBtDblYuOu639npYZe2cdNdhe94hCo4/edit?usp=sharing)
-* [Sprint plan 2](https://docs.google.com/document/d/1VApJ7ElBpeR2eTZVy8lcSh5JJndRZWuMu4Pivr8VIjc/edit)
+* [Sprint plan 1 24-04 tot 01-05](https://docs.google.com/document/d/1vRQhqiBunwlccBtDblYuOu639npYZe2cdNdhe94hCo4/edit?usp=sharing)
+* [Sprint plan 2 01-05 tot 08-05](https://docs.google.com/document/d/1VApJ7ElBpeR2eTZVy8lcSh5JJndRZWuMu4Pivr8VIjc/edit)
 
 # Sprint reflections
 >[Template](https://docs.google.com/document/d/1m331O24X8a244nZ-bZIm55mwGAo2s8EA59PelzoA4Tg/edit?usp=sharing)
