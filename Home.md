@@ -10,7 +10,7 @@ Scrum master<br>
 Interaction design<br>
 SFX/Audio design<br>
 
-![Stephan](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/stephan.jpg) [Stephan Dumasy](https://github.com/SDumasy)br>
+![Stephan](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/stephan.jpg) [Stephan Dumasy](https://github.com/SDumasy)<br>
 Lead tester<br>
 
 ![Danilo](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/danilo.jpg)[Danilo Dumeljic](https://github.com/Danilodum14)<br>
