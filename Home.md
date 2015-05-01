@@ -41,6 +41,7 @@ Top 3 game concepts:
 >[Template](https://docs.google.com/document/d/12Y4lB1AC_Se7uZUazO-IsvptyjopzE0rJMMrH_Z0ymg/edit?usp=sharing)  
 
 * [Sprint plan 1](https://docs.google.com/document/d/1vRQhqiBunwlccBtDblYuOu639npYZe2cdNdhe94hCo4/edit?usp=sharing)
+* [Sprint plan 2](https://docs.google.com/document/d/1r5Ux8eWI95Zv2-06vGxbmC3-a6yJoGbao-iyvLeDmpY/edit)
 
 # Sprint reflections
 >[Template](https://docs.google.com/document/d/1m331O24X8a244nZ-bZIm55mwGAo2s8EA59PelzoA4Tg/edit?usp=sharing)
