@@ -17,11 +17,14 @@ Top 3 game concepts:
 
 * [Sprint plan 1](https://docs.google.com/document/d/1vRQhqiBunwlccBtDblYuOu639npYZe2cdNdhe94hCo4/edit?usp=sharing) - 24-04 to 01-05
 * [Sprint plan 2](https://docs.google.com/document/d/12hU432OuZfTBEAKLUxqphhLhSUBYFGiok8BPSkgfaE4/edit?usp=sharing) - 01-05 to 08-05
+* [Sprint plan 2](https://docs.google.com/document/d/1MKesUMw89bNr8NfoSyYc9OehvUcq_3zH81XLHt9v3mU/edit?usp=sharing) - 01-05 to 15-05 
 
 # Sprint reflections
 >[Template](https://docs.google.com/document/d/1m331O24X8a244nZ-bZIm55mwGAo2s8EA59PelzoA4Tg/edit?usp=sharing)
 
 * [Sprint reflection 1](https://docs.google.com/document/d/1Gof24TnPUeGEofsJjFFnHqEDvHVXLiA97C4mEP1ALeM/edit?usp=sharing)
+* [Sprint reflection 2](https://docs.google.com/document/d/1Pz1sKK-oaUBQnxLtopZ6XVUb0fvT9awRaEZyzXOw3is/edit?usp=sharing)
+
 
 # Product Vision
 [Product Vision](https://docs.google.com/document/d/1s4fNjvkDWs2IA3cPfyd8rPcOubuiX0KGI8fm_uCNets/edit)
