@@ -1,4 +1,4 @@
-Welcome! Here's a link to our [main](Main) page
+Welcome! Here's a link to our [main](Main) page.
 
 # Team Role Division
 ![Dennis](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/dennis.jpg)
