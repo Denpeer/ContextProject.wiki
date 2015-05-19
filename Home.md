@@ -13,13 +13,13 @@ Interaction design<br>
 SFX/Audio design<br>
 
 ![Stephan](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/stephan.jpg) [Stephan Dumasy](https://github.com/SDumasy)<br>
-Lead tester<br>
+Lead QA<br>
 
 ![Danilo](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/danilo.jpg)[Danilo Dumeljic](https://github.com/Danilodum14)<br>
-Lead artist<br>
+Lead Artist<br>
 
 ![Jonathan](https://raw.githubusercontent.com/Denpeer/ContextProject/master/Wiki%20pictures/jonathan.jpg) [Jonathan Raes](https://github.com/jonathanraes)<br>
-Lead programmer<br>
+Lead Programmer<br>
 
 
 Click [here]
