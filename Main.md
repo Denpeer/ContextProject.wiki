@@ -20,6 +20,7 @@ Top 3 game concepts:
 * [Sprint plan 3](https://docs.google.com/document/d/1MKesUMw89bNr8NfoSyYc9OehvUcq_3zH81XLHt9v3mU/edit?usp=sharing) - 08-05 to 15-05
 * [Sprint plan 4](https://docs.google.com/document/d/1dNWcVtjSX1p7_TJ6oQkZl6Ii_g-i1Ihhb3xW6CHE-IE/edit?usp=sharing) - 15-05 to 22-05
 * [Sprint plan 5](https://docs.google.com/document/d/15BV1Pnmb-cXvDwNdiebwcSWpBYX73roGlRvlzYxP5Xw/edit?usp=sharing) - 22-05 to 29-05
+* [Sprint plan 6](https://docs.google.com/document/d/1trU2ONmccfYU_49N3ev1wl7-gMBPq9TIt0yDlCiNywU/edit#) - 29-05 to 05-06
 
 # Sprint reflections
 >[Template](https://docs.google.com/document/d/1m331O24X8a244nZ-bZIm55mwGAo2s8EA59PelzoA4Tg/edit?usp=sharing)
@@ -28,6 +29,7 @@ Top 3 game concepts:
 * [Sprint reflection 2](https://docs.google.com/document/d/1Pz1sKK-oaUBQnxLtopZ6XVUb0fvT9awRaEZyzXOw3is/edit?usp=sharing)
 * [Sprint reflection 3](https://docs.google.com/document/d/1soP6USCJuzbvjjLtrZ1HSLK65qgAkW2U4dAYQOOt2k4/edit#)
 * [Sprint reflection 4](https://docs.google.com/document/d/12Ff0rvEDFo7Frc8Qu3jl1U-ZVcGjLRLOpBB400AOkPI/edit?usp=sharing)
+* [Sprint reflection 5](https://docs.google.com/document/d/1BskK1sD5Ezsm2gANVsfMy8Yd4IvcYTqZ49ZJoD227aw/edit#)
 
 # Product Vision
 [Product Vision](https://docs.google.com/document/d/1s4fNjvkDWs2IA3cPfyd8rPcOubuiX0KGI8fm_uCNets/edit)
