@@ -1,5 +1,6 @@
 # Ideas  
 [Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit)
+[Powerup Ideas](https://docs.google.com/document/d/1TbSZ_y7nGLASzpUHqpZG_ma6q6fvVskipFUMaEoB3xM/edit)
 
 Top 3 game concepts:  
 * [Wave Game](https://drive.google.com/open?id=1LTdWfL17AkX45KKw4hdkzAhpQ-jskM-_8oxszEClwOU&authuser=0)  
