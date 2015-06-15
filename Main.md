@@ -24,6 +24,7 @@ Top 3 game concepts:
 * [Sprint plan 5](https://docs.google.com/document/d/15BV1Pnmb-cXvDwNdiebwcSWpBYX73roGlRvlzYxP5Xw/edit?usp=sharing) - 22-05 to 29-05
 * [Sprint plan 6](https://docs.google.com/document/d/1trU2ONmccfYU_49N3ev1wl7-gMBPq9TIt0yDlCiNywU/edit#) - 29-05 to 05-06
 * [Sprint plan 7](https://docs.google.com/document/d/13eXCvU8nzi4DMB0CE5SWdvluDtOOmdIGXAtNZjeKJzE/edit?usp=sharing) - 05-6 to 12-06
+* [Sprint plan 8](https://docs.google.com/document/d/1biZbbQrj9RaiTUftZ5rNGMuIxh72ebM9mHY4HudvJkM/edit) - 12-06 to 19-06
 
 # Sprint reflections
 >[Template](https://docs.google.com/document/d/1m331O24X8a244nZ-bZIm55mwGAo2s8EA59PelzoA4Tg/edit?usp=sharing)
