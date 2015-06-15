@@ -35,6 +35,7 @@ Top 3 game concepts:
 * [Sprint reflection 4](https://docs.google.com/document/d/12Ff0rvEDFo7Frc8Qu3jl1U-ZVcGjLRLOpBB400AOkPI/edit?usp=sharing)
 * [Sprint reflection 5](https://docs.google.com/document/d/1BskK1sD5Ezsm2gANVsfMy8Yd4IvcYTqZ49ZJoD227aw/edit#)
 * [Sprint reflection 6](https://docs.google.com/document/d/1lfKj7lD3DOlw4yOGDTxrtxtgtgLUWaoCEKGKhQ9eOcU/edit?usp=sharing)
+* [Sprint reflection 7](https://docs.google.com/document/d/11A3Zd6H7JyExV2BJuTslsl0WwNTdxhQZq3Cc4Ez0q5w/edit)
 
 # Product Vision
 [Product Vision](https://docs.google.com/document/d/1s4fNjvkDWs2IA3cPfyd8rPcOubuiX0KGI8fm_uCNets/edit)
