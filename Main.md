@@ -46,6 +46,9 @@ Top 3 game concepts:
 # Architecture Design
 [Emergent Architecture Design](https://docs.google.com/document/d/1xHw25OpI_7zmNqh2Toa0XhvmLMQ_66HssOql_ZLmtjw/edit?usp=sharing)
 
-#CHI Play Paper
+# CHI Play Paper
 [CHI Play Paper Outline]
 (https://docs.google.com/document/d/1ZKuIhDlxNSXKI7lj3myQfhm445wKENzIE0uZLpIYK5c/edit?usp=sharing)
+
+# Final Report
+[Final Report Draft](https://docs.google.com/document/d/1KjAnQzUBpXC9Kqh4zxkBHO3U9msLLH6WxsgPhbikoZs/edit?usp=sharing)
