@@ -1,12 +1,12 @@
-# Ideas  
-[Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit)
+# Final Report
+[Final Report Draft](https://docs.google.com/document/d/1KjAnQzUBpXC9Kqh4zxkBHO3U9msLLH6WxsgPhbikoZs/edit?usp=sharing)
 
-[Powerup Ideas](https://docs.google.com/document/d/1TbSZ_y7nGLASzpUHqpZG_ma6q6fvVskipFUMaEoB3xM/edit)
+# Architecture Design
+[Emergent Architecture Design](https://docs.google.com/document/d/1xHw25OpI_7zmNqh2Toa0XhvmLMQ_66HssOql_ZLmtjw/edit?usp=sharing)
 
-Top 3 game concepts:  
-* [Wave Game](https://drive.google.com/open?id=1LTdWfL17AkX45KKw4hdkzAhpQ-jskM-_8oxszEClwOU&authuser=0)  
-* [Act fast - Side Scroller Game](https://drive.google.com/open?id=1CgMQkEIsznaFCuRZtY_pz2bY7xNEFIF1n-9SJa7u2Lk&authuser=0)
-* [Ship rowing Game] (https://drive.google.com/open?id=1W7T-9ZOsm7QxxqA3G52smK9YLVJAFE_wfqtjA9xNf68&authuser=0)
+# CHI Play Paper
+[CHI Play Paper Outline]
+(https://docs.google.com/document/d/1ZKuIhDlxNSXKI7lj3myQfhm445wKENzIE0uZLpIYK5c/edit?usp=sharing)
 
 # Backlog
 [Product Backlog](https://docs.google.com/document/d/17XfpulZrMyNjuO4RlfHfs1Iv4gOBFIUQdeF0XdfDXuw/edit?usp=sharing)
@@ -43,12 +43,12 @@ Top 3 game concepts:
 # Product Planning
 [Product Planning](https://docs.google.com/document/d/1MBc6fTl8f5tmQj-X7deXWyMhLHStBxKbqdhZIUGRmM4/edit?usp=sharing)
 
-# Architecture Design
-[Emergent Architecture Design](https://docs.google.com/document/d/1xHw25OpI_7zmNqh2Toa0XhvmLMQ_66HssOql_ZLmtjw/edit?usp=sharing)
+# Ideas  
+[Game Ideas](https://docs.google.com/document/d/1lfnu0PRM0Ttegy95WnSSgtJzzLV9Pt6s4s8GLYahDMk/edit)
 
-# CHI Play Paper
-[CHI Play Paper Outline]
-(https://docs.google.com/document/d/1ZKuIhDlxNSXKI7lj3myQfhm445wKENzIE0uZLpIYK5c/edit?usp=sharing)
+[Powerup Ideas](https://docs.google.com/document/d/1TbSZ_y7nGLASzpUHqpZG_ma6q6fvVskipFUMaEoB3xM/edit)
 
-# Final Report
-[Final Report Draft](https://docs.google.com/document/d/1KjAnQzUBpXC9Kqh4zxkBHO3U9msLLH6WxsgPhbikoZs/edit?usp=sharing)
+Top 3 game concepts:  
+* [Wave Game](https://drive.google.com/open?id=1LTdWfL17AkX45KKw4hdkzAhpQ-jskM-_8oxszEClwOU&authuser=0)  
+* [Act fast - Side Scroller Game](https://drive.google.com/open?id=1CgMQkEIsznaFCuRZtY_pz2bY7xNEFIF1n-9SJa7u2Lk&authuser=0)
+* [Ship rowing Game] (https://drive.google.com/open?id=1W7T-9ZOsm7QxxqA3G52smK9YLVJAFE_wfqtjA9xNf68&authuser=0)
