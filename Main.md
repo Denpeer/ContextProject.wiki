@@ -5,9 +5,9 @@
 [Emergent Architecture Design](https://docs.google.com/document/d/1xHw25OpI_7zmNqh2Toa0XhvmLMQ_66HssOql_ZLmtjw/edit?usp=sharing)
 
 # CHI Play Paper
-[CHI Play Paper Outline]
+* [CHI Play Paper Outline]
 (https://docs.google.com/document/d/1ZKuIhDlxNSXKI7lj3myQfhm445wKENzIE0uZLpIYK5c/edit?usp=sharing)
-[CHI PLAY REPORT DRAFT]
+* [CHI PLAY REPORT DRAFT]
 (https://docs.google.com/document/d/1QlSVilxqrpDpJM-OzuvZE3XTa0U60AqdT_PQkKxTPNU/edit?usp=sharing)
 
 # Backlog
