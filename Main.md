@@ -7,6 +7,8 @@
 # CHI Play Paper
 [CHI Play Paper Outline]
 (https://docs.google.com/document/d/1ZKuIhDlxNSXKI7lj3myQfhm445wKENzIE0uZLpIYK5c/edit?usp=sharing)
+[CHI PLAY REPORT DRAFT]
+(https://docs.google.com/document/d/1QlSVilxqrpDpJM-OzuvZE3XTa0U60AqdT_PQkKxTPNU/edit?usp=sharing)
 
 # Backlog
 [Product Backlog](https://docs.google.com/document/d/17XfpulZrMyNjuO4RlfHfs1Iv4gOBFIUQdeF0XdfDXuw/edit?usp=sharing)
